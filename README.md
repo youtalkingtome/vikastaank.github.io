@@ -1,7 +1,8 @@
 
 # Hello , I'm Vikas Taank!
-![IMG_2029](https://github.com/user-attachments/assets/fd1c33ee-d5f4-4d36-9b0b-f07bca8d187a)
 
+
+<img width="820" height="549" alt="Screenshot 2025-01-23 at 10 15 55 AM" src="https://github.com/user-attachments/assets/998478e7-a21d-4408-80e3-5d1c63bb5325" />
 
 
 Welcome to my GitHub profile! I'm a passionate developer who loves learning new technologies, solving real-world problems, and building cool projects.
