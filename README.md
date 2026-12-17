@@ -20,6 +20,14 @@ I use drawings to make complex systems understandable. This visual collection ga
 
 Twenty-four original illustrations from seven April 2024 *Al·go·rith·mic Problems* articles, progressively arranged into five chapters: scanning and accumulation, matching and counting, sliding windows, two pointers, and arrays versus linked lists. The sketches are preserved; accompanying explanations clarify algorithm invariants, complexity, and edge cases. [Java examples and executable checks](AlgorithmIllustrations.java) can be run with Java 17+ using `java AlgorithmIllustrations.java`.
 
+## Visual Java Concurrency Atlas
+
+[**Explore Java Concurrency, Illustrated →**](https://youtalkingtome.github.io/vikastaank.github.io/concurrency.html)
+
+![Original kitchen analogy showing structured task scopes](concurrency-scope-overview.png)
+
+Twenty original visual assets from seven November–December 2024 articles, organized into five chapters: task lifecycle, structured concurrency, executor cleanup and workload tuning, queue contention and backpressure, and queue selection. The original drawings are preserved with editorial notes, version-specific API references, and companion Java examples (stable executor checks tested). [Executor examples](ConcurrencyIllustrations.java) run on Java 21 with `java ConcurrencyIllustrations.java`; [historical preview examples](StructuredConcurrencyPreview.java) can be run with a full matching JDK, for example `java --enable-preview --source 23 StructuredConcurrencyPreview.java` on JDK 23 (documentation-reviewed, not runtime-tested here). The historical API corresponds to the Java 23 articles; preview syntax varies by release.
+
 ## Engineering portfolio
 
 This repository hosts my professional portfolio: original architecture blueprints, production engineering lessons, technical publications and a public-facing résumé.
@@ -32,6 +40,7 @@ This repository hosts my professional portfolio: original architecture blueprint
 
 ## Explore
 
+- [Visual Java Concurrency Atlas](https://youtalkingtome.github.io/vikastaank.github.io/concurrency.html)
 - [Visual Algorithm Atlas](https://youtalkingtome.github.io/vikastaank.github.io/algorithms.html)
 - [Visual Architecture Atlas](https://youtalkingtome.github.io/vikastaank.github.io/illustrations.html)
 - [Portfolio website](https://youtalkingtome.github.io/vikastaank.github.io/)
