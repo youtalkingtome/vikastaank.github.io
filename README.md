@@ -1,8 +1,16 @@
 # Vikas Taank — Engineering Beyond Code
 
-**Java Solution Architect · Engineering Leader · Technical Author**
+**Java Solution Architect · Engineering Leader · Systems Thinker · Technical Illustrator · Author**
 
 I design secure, scalable and resilient distributed systems, with 21+ years of experience in enterprise engineering. My background spans banking, insurance and telecommunications, with deep expertise in Java concurrency, JVM performance, reactive microservices and cloud-native modernization. B.Tech., IIT Roorkee.
+
+## Visual Architecture Atlas
+
+[**Explore the illustrated microservices journey →**](https://youtalkingtome.github.io/vikastaank.github.io/illustrations.html)
+
+![Loose coupling and database per service, a hand-drawn architecture illustration](atlas-loose-coupling.png)
+
+I use drawings to make complex systems understandable. This visual collection gathers 14 illustrations from my 2024 Medium series into four progressive chapters: design principles, container packaging, scaling and independent deployment, and safe rollout strategies. Every illustration is archived alongside the gallery in this repository.
 
 ## Engineering portfolio
 
@@ -16,6 +24,7 @@ This repository hosts my professional portfolio: original architecture blueprint
 
 ## Explore
 
+- [Visual Architecture Atlas](https://youtalkingtome.github.io/vikastaank.github.io/illustrations.html)
 - [Portfolio website](https://youtalkingtome.github.io/vikastaank.github.io/)
 - [Public résumé](resume.pdf)
 - [Medium publications](https://medium.com/@vikas.taank_40391)
