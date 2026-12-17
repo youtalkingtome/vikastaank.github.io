@@ -19,7 +19,7 @@ This repository hosts my professional portfolio: original architecture blueprint
 - [Portfolio website](https://youtalkingtome.github.io/vikastaank.github.io/)
 - [Public résumé](resume.pdf)
 - [Medium publications](https://medium.com/@vikas.taank_40391)
-- [LinkedIn](https://www.linkedin.com/in/vikastaank/)
+- [LinkedIn](https://www.linkedin.com/in/vikas-taank-02746940/)
 - [GitHub profile](https://github.com/youtalkingtome)
 
 The architecture examples are independent reference designs, not proprietary employer implementations. Company-confidential information, internal source code and private production metrics are intentionally excluded.
