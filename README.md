@@ -12,6 +12,14 @@ I design secure, scalable and resilient distributed systems, with 21+ years of e
 
 I use drawings to make complex systems understandable. This visual collection gathers 14 illustrations from my 2024 Medium series into four progressive chapters: design principles, container packaging, scaling and independent deployment, and safe rollout strategies. Every illustration is archived alongside the gallery in this repository.
 
+## Visual Algorithm Atlas
+
+[**Explore Algorithms, Illustrated →**](https://youtalkingtome.github.io/vikastaank.github.io/algorithms.html)
+
+![The largest container problem: comparing pillar heights and the winning area](algo-container-pointers.png)
+
+Twenty-four original illustrations from seven April 2024 *Al·go·rith·mic Problems* articles, progressively arranged into five chapters: scanning and accumulation, matching and counting, sliding windows, two pointers, and arrays versus linked lists. The sketches are preserved; accompanying explanations clarify algorithm invariants, complexity, and edge cases. [Java examples and executable checks](AlgorithmIllustrations.java) can be run with Java 17+ using `java AlgorithmIllustrations.java`.
+
 ## Engineering portfolio
 
 This repository hosts my professional portfolio: original architecture blueprints, production engineering lessons, technical publications and a public-facing résumé.
@@ -24,6 +32,7 @@ This repository hosts my professional portfolio: original architecture blueprint
 
 ## Explore
 
+- [Visual Algorithm Atlas](https://youtalkingtome.github.io/vikastaank.github.io/algorithms.html)
 - [Visual Architecture Atlas](https://youtalkingtome.github.io/vikastaank.github.io/illustrations.html)
 - [Portfolio website](https://youtalkingtome.github.io/vikastaank.github.io/)
 - [Public résumé](resume.pdf)
