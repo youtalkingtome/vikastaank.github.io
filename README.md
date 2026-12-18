@@ -26,7 +26,7 @@ Twenty-four original illustrations from seven April 2024 *Al·go·rith·mic Prob
 
 ![Original kitchen analogy showing structured task scopes](concurrency-scope-overview.png)
 
-Twenty original visual assets from seven November–December 2024 articles, organized into five chapters: task lifecycle, structured concurrency, executor cleanup and workload tuning, queue contention and backpressure, and queue selection. The original drawings are preserved with editorial notes, version-specific API references, and companion Java examples (stable executor checks tested). [Executor examples](ConcurrencyIllustrations.java) run on Java 21 with `java ConcurrencyIllustrations.java`; [historical preview examples](StructuredConcurrencyPreview.java) can be run with a full matching JDK, for example `java --enable-preview --source 23 StructuredConcurrencyPreview.java` on JDK 23 (documentation-reviewed, not runtime-tested here). The historical API corresponds to the Java 23 articles; preview syntax varies by release.
+Twenty original visual assets from seven November–December 2024 articles, expanded to nine chapters: memory model, shared state, thread coordination, CompletableFuture and virtual threads, task lifecycle, structured concurrency, executor tuning, contention, and queue selection. [Java 21 foundations examples](ConcurrencyFoundations.java) were source-launcher tested. The original drawings are preserved with editorial notes, version-specific API references, and companion Java examples (stable executor checks tested). [Executor examples](ConcurrencyIllustrations.java) run on Java 21 with `java ConcurrencyIllustrations.java`; [historical preview examples](StructuredConcurrencyPreview.java) can be run with a full matching JDK, for example `java --enable-preview --source 23 StructuredConcurrencyPreview.java` on JDK 23 (documentation-reviewed, not runtime-tested here). The historical API corresponds to the Java 23 articles; preview syntax varies by release.
 
 ## Visual AWS Cloud Atlas
 
@@ -35,6 +35,14 @@ Twenty original visual assets from seven November–December 2024 articles, orga
 ![Original illustrated client-side regional routing and DynamoDB replication](cloud-global-routing.png)
 
 Fourteen original illustrations from ten March 2025 *Cloud Fundamentals* articles, in five chapters: EC2 recovery and availability, stable networking endpoints, DynamoDB keys and indexes, streams and global tables, and AWS Lambda concurrency. AWS reference additions cover recovery objectives, current recovery behavior, IMDSv2, endpoint trade-offs, idempotent stream processing, MREC versus MRSC, and a Lambda concurrency estimator. Original artwork is preserved; editorial notes correct historical terminology. The examples are educational and were not deployed to AWS.
+
+## Visual Docker Engineering Atlas
+
+[**Explore Docker, Illustrated →**](https://youtalkingtome.github.io/vikastaank.github.io/docker.html)
+
+![Original Dockerfile sketch from the architecture atlas](atlas-dockerfile.png)
+
+Adapted from the March 2026 Docker writings, in five chapters: Linux isolation, image and container layers, build efficiency, runtime configuration, and security. Three existing Docker artwork assets are reused without double-counting the 72 distinct original illustrations. New editorial diagrams, a cache-invalidation model, an illustrative JVM memory-budget calculator, Docker reference links and a [Java + Docker lab](DockerJavaLab.zip) accompany the content. The Java source is independently runnable; Docker build and deployment were not tested here.
 
 ## Engineering portfolio
 
@@ -48,6 +56,7 @@ This repository hosts my professional portfolio: original architecture blueprint
 
 ## Explore
 
+- [Visual Docker Engineering Atlas](https://youtalkingtome.github.io/vikastaank.github.io/docker.html)
 - [Visual AWS Cloud Atlas](https://youtalkingtome.github.io/vikastaank.github.io/cloud.html)
 - [Visual Java Concurrency Atlas](https://youtalkingtome.github.io/vikastaank.github.io/concurrency.html)
 - [Visual Algorithm Atlas](https://youtalkingtome.github.io/vikastaank.github.io/algorithms.html)
